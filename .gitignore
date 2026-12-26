@@ -1,0 +1,20 @@
+# WHMCS runtime data
+configuration.php
+*.log
+
+# Secrets and environment files
+.env
+.env.*
+*.pem
+*.key
+
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# PHP
+vendor/
+cache/

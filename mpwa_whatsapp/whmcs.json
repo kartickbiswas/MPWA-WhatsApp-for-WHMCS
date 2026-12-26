@@ -1,0 +1,30 @@
+{
+  "schema": "1.0",
+  "type": "whmcs-addons",
+  "name": "mpwa_whatsapp",
+  "license": "proprietary",
+  "category": "notifications",
+  "description": {
+    "name": "MPWA WhatsApp Notifications",
+    "tagline": "Automate WHMCS client notifications through the MPWA WhatsApp Gateway.",
+    "long": "Integrate your WHMCS installation with the MPWA WhatsApp Gateway to automate WhatsApp notifications for client registration, invoice creation, payment confirmation, new orders, and invoice due reminders. Configure an administrator WhatsApp number to receive copies of outgoing notification messages. Requires a compatible MPWA WhatsApp Gateway installation and API access.",
+    "features": [
+      "WhatsApp notifications for new client registrations",
+      "WhatsApp notifications when invoices are created",
+      "WhatsApp notifications when invoice payments are received",
+      "WhatsApp notifications for new orders",
+      "WhatsApp reminders for invoices due",
+      "Administrator WhatsApp CC for outgoing notifications",
+      "Centralized gateway configuration through WHMCS addon settings"
+    ]
+  },
+  "support": {
+    "docs_url": ""
+  },
+  "authors": [
+    {
+      "name": "Kartick Biswas",
+      "homepage": ""
+    }
+  ]
+}
