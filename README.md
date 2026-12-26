@@ -5,9 +5,11 @@
 [![License](https://img.shields.io/badge/license-Proprietary-red.svg)](#license)
 [![WHMCS](https://img.shields.io/badge/WHMCS-Addon-2e7d32.svg)](https://www.whmcs.com/)
 [![PHP](https://img.shields.io/badge/PHP-7.4%2B-777bb4.svg)](https://www.php.net/)
-[![Security](https://img.shields.io/badge/security-hardened-success.svg)](SECURITY.md)
+[![Security](https://img.shields.io/badge/Security-Policy-blue.svg)](SECURITY.md)
 
 **Professional WhatsApp automation for WHMCS businesses.**
+
+[Highlights](#highlights) · [How It Works](#how-it-works) · [Installation](#installation) · [Configuration](#configuration) · [Security](#security)
 
 </div>
 
@@ -28,6 +30,19 @@ MPWA WhatsApp Notifications connects WHMCS with an MPWA-compatible WhatsApp Gate
 - TLS certificate/hostname verification enabled
 - WHMCS CSRF protection on all state-changing admin actions
 - Private, loopback, link-local, and reserved network address protection
+
+## How It Works
+
+```mermaid
+flowchart LR
+    A[WHMCS event] --> B[Enabled hook and template]
+    B --> C[Resolve merge fields and recipient]
+    C --> D[MPWA Gateway API]
+    D --> E[WhatsApp sender]
+    D --> F[Message result log]
+```
+
+Automatic notification hooks check whether the module and relevant template are enabled before sending. Gateway responses are recorded in the module message log.
 
 ## Requirements
 
